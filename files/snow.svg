@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd" width="480" height="360" viewBox="0 0 480 360" version="1.1">
+  <sodipodi:namedview inkscape:document-units="px" pagecolor="#ffffff" bordercolor="#666666"/>
+  <title>小雪人（完成範例）</title>
+  <g inkscape:groupmode="layer" inkscape:label="完成範例" id="layer1">
+    <ellipse cx="240" cy="332" rx="150" ry="14" fill="#dbeafe"/>
+    <circle cx="240" cy="265" r="70" fill="#ffffff" stroke="#8fb3d9" stroke-width="4" stroke-linejoin="round"/>
+    <circle cx="240" cy="160" r="50" fill="#ffffff" stroke="#8fb3d9" stroke-width="4" stroke-linejoin="round"/>
+    <circle cx="222" cy="150" r="6" fill="#1f2a44"/>
+    <circle cx="258" cy="150" r="6" fill="#1f2a44"/>
+    <polygon points="268.0,170.0 244.0,183.9 244.0,156.1" fill="#ff8a3d"/>
+    <circle cx="240" cy="235" r="7" fill="#1f2a44"/>
+    <circle cx="240" cy="262" r="7" fill="#1f2a44"/>
+    <circle cx="240" cy="289" r="7" fill="#1f2a44"/>
+    <rect x="200" y="112" width="80" height="10" fill="#1f2a44"/>
+    <rect x="215" y="70" width="50" height="45" rx="4" ry="4" fill="#1f2a44"/>
+    <rect x="215" y="100" width="50" height="8" fill="#e5484d"/>
+    <rect x="198" y="200" width="84" height="16" rx="8" ry="8" fill="#e5484d"/>
+    <rect x="255" y="205" width="16" height="40" rx="6" ry="6" fill="#e5484d" transform="rotate(-10 263 225)"/>
+  </g>
+</svg>

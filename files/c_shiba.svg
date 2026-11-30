@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd" width="480" height="360" viewBox="0 0 480 360" version="1.1">
+  <sodipodi:namedview inkscape:document-units="px" pagecolor="#ffffff" bordercolor="#666666"/>
+  <title>柴犬（完成範例）</title>
+  <g inkscape:groupmode="layer" inkscape:label="完成範例" id="layer1">
+    <path d="M282,250 C335,240 335,190 302,196 C282,200 290,226 306,220" fill="none" stroke="#1f2a44" stroke-width="22" stroke-linejoin="round" stroke-linecap="round"/><path d="M282,250 C335,240 335,190 302,196 C282,200 290,226 306,220" fill="none" stroke="#f4a259" stroke-width="14" stroke-linejoin="round" stroke-linecap="round"/>
+    <polygon points="168.0,138.0 174.0,60.0 220.0,90.0" fill="#f4a259" stroke="#1f2a44" stroke-width="4" stroke-linejoin="round"/><polygon points="312.0,138.0 306.0,60.0 260.0,90.0" fill="#f4a259" stroke="#1f2a44" stroke-width="4" stroke-linejoin="round"/><polygon points="180.0,118.0 182.0,78.0 206.0,94.0" fill="#fde68a"/><polygon points="300.0,118.0 298.0,78.0 274.0,94.0" fill="#fde68a"/>
+    <g transform="rotate(0 220 285)"><rect x="207.0" y="285" width="26" height="44" rx="12.0" ry="12.0" fill="#f4a259" stroke="#1f2a44" stroke-width="3" stroke-linejoin="round"/><rect x="208.5" y="315" width="23" height="12.5" rx="10.0" ry="10.0" fill="#fff7ed"/></g><g transform="rotate(0 260 285)"><rect x="247.0" y="285" width="26" height="44" rx="12.0" ry="12.0" fill="#f4a259" stroke="#1f2a44" stroke-width="3" stroke-linejoin="round"/><rect x="248.5" y="315" width="23" height="12.5" rx="10.0" ry="10.0" fill="#fff7ed"/></g>
+    <ellipse cx="240" cy="262" rx="55" ry="45" fill="#f4a259" stroke="#1f2a44" stroke-width="3" stroke-linejoin="round"/><ellipse cx="240" cy="272" rx="32" ry="28" fill="#fff7ed"/>
+    <g transform="rotate(20 192 248)"><ellipse cx="192" cy="266" rx="13" ry="24" fill="#f4a259" stroke="#1f2a44" stroke-width="3" stroke-linejoin="round"/></g><g transform="rotate(-20 288 248)"><ellipse cx="288" cy="266" rx="13" ry="24" fill="#f4a259" stroke="#1f2a44" stroke-width="3" stroke-linejoin="round"/></g>
+    <ellipse cx="240" cy="148" rx="84" ry="70" fill="#f4a259" stroke="#1f2a44" stroke-width="4" stroke-linejoin="round"/><ellipse cx="210" cy="178" rx="40" ry="30" fill="#fff7ed"/><ellipse cx="270" cy="178" rx="40" ry="30" fill="#fff7ed"/><ellipse cx="212" cy="114" rx="9" ry="6" fill="#fff7ed"/><ellipse cx="268" cy="114" rx="9" ry="6" fill="#fff7ed"/>
+    <circle cx="218" cy="134" r="8" fill="#1f2a44"/><circle cx="262" cy="134" r="8" fill="#1f2a44"/><circle cx="220.8" cy="131.2" r="2.64" fill="#ffffff"/><circle cx="264.8" cy="131.2" r="2.64" fill="#ffffff"/><ellipse cx="240" cy="162" rx="12" ry="8" fill="#1f2a44"/><ellipse cx="240" cy="184" rx="7" ry="8" fill="#ff6b9a"/>
+  </g>
+</svg>

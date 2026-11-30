@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd" width="480" height="360" viewBox="0 0 480 360" version="1.1">
+  <sodipodi:namedview inkscape:document-units="px" pagecolor="#ffffff" bordercolor="#666666"/>
+  <title>紅綠燈（完成範例）</title>
+  <g inkscape:groupmode="layer" inkscape:label="完成範例" id="layer1">
+    <ellipse cx="240" cy="345" rx="50" ry="8" fill="#9ca3af"/>
+    <rect x="228" y="250" width="24" height="95" fill="#6b7280"/>
+    <rect x="185" y="30" width="110" height="230" rx="22" ry="22" fill="#1f2a44"/>
+    <circle cx="240" cy="85" r="28" fill="#e5484d" stroke="#0f172a" stroke-width="3" stroke-linejoin="round"/>
+    <circle cx="240" cy="145" r="28" fill="#ffd166" stroke="#0f172a" stroke-width="3" stroke-linejoin="round"/>
+    <circle cx="240" cy="205" r="28" fill="#22a06b" stroke="#0f172a" stroke-width="3" stroke-linejoin="round"/>
+    <ellipse cx="230" cy="74" rx="8" ry="5" fill="#ffffff" fill-opacity=".6"/>
+    <ellipse cx="230" cy="134" rx="8" ry="5" fill="#ffffff" fill-opacity=".6"/>
+    <ellipse cx="230" cy="194" rx="8" ry="5" fill="#ffffff" fill-opacity=".6"/>
+  </g>
+</svg>

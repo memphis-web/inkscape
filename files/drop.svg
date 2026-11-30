@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd" width="480" height="360" viewBox="0 0 480 360" version="1.1">
+  <sodipodi:namedview inkscape:document-units="px" pagecolor="#ffffff" bordercolor="#666666"/>
+  <title>雨滴寶寶（完成範例）</title>
+  <g inkscape:groupmode="layer" inkscape:label="完成範例" id="layer1">
+    <path d="M240,50 C240,50 330,165 330,222 C330,272 290,310 240,310 C190,310 150,272 150,222 C150,165 240,50 240,50 Z" fill="#60a5fa" stroke="#1e3a8a" stroke-width="4" stroke-linejoin="round"/>
+    <ellipse cx="195" cy="180" rx="12" ry="22" fill="#ffffff" opacity=".7" transform="rotate(25 195 180)"/>
+    <circle cx="215" cy="240" r="8" fill="#1f2a44"/>
+    <circle cx="265" cy="240" r="8" fill="#1f2a44"/>
+    <circle cx="218" cy="237" r="2.5" fill="#fff"/>
+    <circle cx="268" cy="237" r="2.5" fill="#fff"/>
+    <ellipse cx="195" cy="262" rx="12" ry="7" fill="#f9a8d4"/>
+    <ellipse cx="285" cy="262" rx="12" ry="7" fill="#f9a8d4"/>
+    <ellipse cx="240" cy="262" rx="7" ry="5" fill="#1e3a8a"/>
+  </g>
+</svg>

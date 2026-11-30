@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd" width="480" height="360" viewBox="0 0 480 360" version="1.1">
+  <sodipodi:namedview inkscape:document-units="px" pagecolor="#ffffff" bordercolor="#666666"/>
+  <title>三球冰淇淋（完成範例）</title>
+  <g inkscape:groupmode="layer" inkscape:label="完成範例" id="layer1">
+    <polygon points="170.0,190.0 310.0,190.0 240.0,345.0" fill="#f2b56b" stroke="#92400e" stroke-width="4" stroke-linejoin="round"/>
+    <line x1="190" y1="225" x2="285" y2="260" stroke="#92400e" stroke-width="3" stroke-linecap="round" />
+    <line x1="200" y1="270" x2="270" y2="205" stroke="#92400e" stroke-width="3" stroke-linecap="round" />
+    <line x1="215" y1="300" x2="290" y2="215" stroke="#92400e" stroke-width="3" stroke-linecap="round" />
+    <circle cx="190" cy="150" r="62" fill="#ff9fc6" stroke="#be185d" stroke-width="4" stroke-linejoin="round"/><circle cx="290" cy="150" r="62" fill="#ff9fc6" stroke="#be185d" stroke-width="4" stroke-linejoin="round"/><circle cx="240" cy="95" r="62" fill="#ff9fc6" stroke="#be185d" stroke-width="4" stroke-linejoin="round"/><circle cx="190" cy="150" r="60" fill="#ff9fc6"/><circle cx="290" cy="150" r="60" fill="#ff9fc6"/><circle cx="240" cy="95" r="60" fill="#ff9fc6"/>
+    <circle cx="170" cy="200" r="12" fill="#ff9fc6"/>
+    <circle cx="305" cy="205" r="10" fill="#ff9fc6"/>
+    <circle cx="255" cy="208" r="9" fill="#ff9fc6"/>
+    <circle cx="240" cy="30" r="16" fill="#e5484d" stroke="#9f1239" stroke-width="3" stroke-linejoin="round"/>
+    <circle cx="222" cy="150" r="7" fill="#1f2a44"/>
+    <circle cx="258" cy="150" r="7" fill="#1f2a44"/>
+    <ellipse cx="240" cy="168" rx="8" ry="5" fill="#be185d"/>
+  </g>
+</svg>

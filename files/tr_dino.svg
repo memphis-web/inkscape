@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd" width="480" height="360" viewBox="0 0 480 360" version="1.1">
+  <sodipodi:namedview inkscape:document-units="px" pagecolor="#ffffff" bordercolor="#666666"/>
+  <title>小恐龍剪影（完成範例）</title>
+  <g inkscape:groupmode="layer" inkscape:label="完成範例" id="layer1">
+    <path d="M92.8,260.0 C92.8,260.0 147.2,144.8 217.6,138.4 C288.0,132.0 275.2,173.6 291.2,135.2 C307.2,96.8 307.2,71.2 345.6,71.2 C384.0,71.2 393.6,109.6 393.6,109.6 C393.6,109.6 332.8,138.4 332.8,138.4 C332.8,138.4 336.0,173.6 329.6,212.0 C323.2,250.4 320.0,311.2 320.0,311.2 C320.0,311.2 275.2,311.2 275.2,311.2 C275.2,311.2 259.2,260.0 259.2,260.0 C259.2,260.0 272.0,256.8 214.4,263.2 C156.8,269.6 156.8,247.2 92.8,260.0 Z" fill="#14b8a6" stroke="#1f2a44" stroke-width="3" stroke-linejoin="round"/>
+  </g>
+</svg>

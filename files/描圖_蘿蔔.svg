@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   width="480" height="360" viewBox="0 0 480 360" version="1.1">
+  <sodipodi:namedview pagecolor="#ffffff" bordercolor="#666666" inkscape:document-units="px" inkscape:current-layer="layer2"/>
+  <defs>
+    <marker id="arr0" orient="auto" refX="5" refY="5" markerWidth="6" markerHeight="6" viewBox="0 0 10 10"><path d="M0,0 L10,5 L0,10 z" fill="#ff8a3d"/></marker>
+    <marker id="arr1" orient="auto" refX="5" refY="5" markerWidth="6" markerHeight="6" viewBox="0 0 10 10"><path d="M0,0 L10,5 L0,10 z" fill="#00a651"/></marker>
+  </defs>
+  <g inkscape:groupmode="layer" id="layer1" inkscape:label="描圖底稿（已鎖定）" sodipodi:insensitive="true" style="opacity:0.3">
+    <path d="M186.0,90.0 C186.0,90.0 273.0,24.0 294.0,90.0 C315.0,156.0 240.0,309.0 240.0,309.0 C240.0,309.0 210.0,165.0 186.0,90.0 Z" fill="#ff8a3d" stroke="#94a3b8" stroke-width="1.5" stroke-linejoin="round"/><path d="M183.6,82.4 L174.4,53.8" stroke="#ff8a3d" stroke-width="3" fill="none" marker-end="url(#arr0)"/><circle cx="186.0" cy="90.0" r="5" fill="#ff0000"/><text x="195.0" y="83.0" font-size="14" font-weight="bold" font-family="sans-serif" fill="#000">1</text><path d="M296.4,97.6 L305.5,126.2" stroke="#00a651" stroke-width="3" fill="none" marker-end="url(#arr1)"/><circle cx="294.0" cy="90.0" r="5" fill="#666666"/><text x="303.0" y="83.0" font-size="14" font-weight="bold" font-family="sans-serif" fill="#000">2</text><circle cx="240.0" cy="309.0" r="5" fill="#666666"/><text x="249.0" y="302.0" font-size="14" font-weight="bold" font-family="sans-serif" fill="#000">3</text>
+    <text x="12" y="350" font-size="13" font-family="sans-serif" fill="#000">描圖練習：蘿蔔　紅點＝第1點（點一下）　綠箭頭＝按住往這方向拉　橘箭頭＝最後回到第1點拉的方向</text>
+  </g>
+  <g inkscape:groupmode="layer" id="layer2" inkscape:label="我的作品"/>
+</svg>

@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd" width="480" height="360" viewBox="0 0 480 360" version="1.1">
+  <sodipodi:namedview inkscape:document-units="px" pagecolor="#ffffff" bordercolor="#666666"/>
+  <title>班級專屬表情＋對話泡泡（完成範例）</title>
+  <g inkscape:groupmode="layer" inkscape:label="完成範例" id="layer1">
+    <circle cx="170" cy="200" r="90" fill="#ffd166" stroke="#1f2a44" stroke-width="4" stroke-linejoin="round"/>
+    <polygon points="138.0,158.0 143.9,171.9 158.9,173.2 147.5,183.1 150.9,197.8 138.0,190.0 125.1,197.8 128.5,183.1 117.1,173.2 132.1,171.9" fill="#ff8a3d" stroke="#1f2a44" stroke-width="3" stroke-linejoin="round"/>
+    <polygon points="202.0,158.0 207.9,171.9 222.9,173.2 211.5,183.1 214.9,197.8 202.0,190.0 189.1,197.8 192.5,183.1 181.1,173.2 196.1,171.9" fill="#ff8a3d" stroke="#1f2a44" stroke-width="3" stroke-linejoin="round"/>
+    <ellipse cx="170" cy="236" rx="30" ry="20" fill="#e5484d"/>
+    <rect x="150" y="218" width="40" height="8" rx="3" ry="3" fill="#ffffff"/>
+    <polygon points="300.0,120.0 270.0,160.0 330.0,130.0" fill="#ffffff" stroke="#1f2a44" stroke-width="4" stroke-linejoin="round"/>
+    <ellipse cx="360" cy="90" rx="100" ry="55" fill="#ffffff" stroke="#1f2a44" stroke-width="4" stroke-linejoin="round"/>
+    <text x="360" y="103" font-size="36" fill="#1f2a44" text-anchor="middle" font-weight="700" font-family="Noto Sans TC, Microsoft JhengHei, PingFang TC, sans-serif" >加油！</text>
+    <rect x="95" y="300" width="150" height="44" rx="12" ry="12" fill="#dbeafe" stroke="#3b82f6" stroke-width="3" stroke-linejoin="round" stroke-dasharray="8 5"/>
+    <text x="170" y="330" font-size="22" fill="#1e3a8a" text-anchor="middle" font-weight="700" font-family="Noto Sans TC, Microsoft JhengHei, PingFang TC, sans-serif" >6年2班</text>
+  </g>
+</svg>

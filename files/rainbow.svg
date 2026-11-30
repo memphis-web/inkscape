@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd" width="480" height="360" viewBox="0 0 480 360" version="1.1">
+  <sodipodi:namedview inkscape:document-units="px" pagecolor="#ffffff" bordercolor="#666666"/>
+  <title>彩虹（完成範例）</title>
+  <g inkscape:groupmode="layer" inkscape:label="完成範例" id="layer1">
+    
+    
+    <path d="M90,300 A150,150 0 0 1 390,300 L370,300 A130,130 0 0 0 110,300 Z" fill="#e5484d" stroke="#1f2a44" stroke-width="1" stroke-linejoin="round"/><path d="M110,300 A130,130 0 0 1 370,300 L350,300 A110,110 0 0 0 130,300 Z" fill="#ff8a3d" stroke="#1f2a44" stroke-width="1" stroke-linejoin="round"/><path d="M130,300 A110,110 0 0 1 350,300 L330,300 A90,90 0 0 0 150,300 Z" fill="#ffd166" stroke="#1f2a44" stroke-width="1" stroke-linejoin="round"/><path d="M150,300 A90,90 0 0 1 330,300 L310,300 A70,70 0 0 0 170,300 Z" fill="#22a06b" stroke="#1f2a44" stroke-width="1" stroke-linejoin="round"/><path d="M170,300 A70,70 0 0 1 310,300 L290,300 A50,50 0 0 0 190,300 Z" fill="#3b82f6" stroke="#1f2a44" stroke-width="1" stroke-linejoin="round"/>
+    <circle cx="80" cy="300" r="30" fill="#ffffff" stroke="#cbd5e1" stroke-width="2" stroke-linejoin="round"/><circle cx="110" cy="290" r="38" fill="#ffffff" stroke="#cbd5e1" stroke-width="2" stroke-linejoin="round"/><circle cx="140" cy="305" r="28" fill="#ffffff" stroke="#cbd5e1" stroke-width="2" stroke-linejoin="round"/><circle cx="340" cy="305" r="28" fill="#ffffff" stroke="#cbd5e1" stroke-width="2" stroke-linejoin="round"/><circle cx="370" cy="290" r="38" fill="#ffffff" stroke="#cbd5e1" stroke-width="2" stroke-linejoin="round"/><circle cx="400" cy="300" r="30" fill="#ffffff" stroke="#cbd5e1" stroke-width="2" stroke-linejoin="round"/>
+    <rect x="60" y="300" width="100" height="30" fill="#ffffff"/>
+    <rect x="320" y="300" width="100" height="30" fill="#ffffff"/>
+  </g>
+</svg>

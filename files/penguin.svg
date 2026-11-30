@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd" width="480" height="360" viewBox="0 0 480 360" version="1.1">
+  <sodipodi:namedview inkscape:document-units="px" pagecolor="#ffffff" bordercolor="#666666"/>
+  <title>企鵝（完成範例）</title>
+  <g inkscape:groupmode="layer" inkscape:label="完成範例" id="layer1">
+    <ellipse cx="275" cy="325" rx="30" ry="13" fill="#ff8a3d"/>
+    <ellipse cx="205" cy="325" rx="30" ry="13" fill="#ff8a3d"/>
+    <path d="M330,160 C310,160 302,200 305,240 C308,270 330,290 365,300 C350,270 355,240 352,210 C350,180 345,160 330,160 Z" fill="#1f2a44"/>
+    <path d="M150,160 C170,160 178,200 175,240 C172,270 150,290 115,300 C130,270 125,240 128,210 C130,180 135,160 150,160 Z" fill="#1f2a44"/>
+    <path d="M240,75 C300,75 330,150 335,220 C340,290 300,325 240,325 C180,325 140,290 145,220 C150,150 180,75 240,75 Z" fill="#1f2a44" stroke="#1f2a44" stroke-width="3" stroke-linejoin="round"/>
+    <path d="M240,140 C285,140 310,195 312,240 C314,290 285,318 240,318 C195,318 166,290 168,240 C170,195 195,140 240,140 Z" fill="#ffffff"/>
+    <circle cx="210" cy="125" r="15" fill="#fff"/>
+    <circle cx="270" cy="125" r="15" fill="#fff"/>
+    <circle cx="213" cy="127" r="8" fill="#1f2a44"/>
+    <circle cx="267" cy="127" r="8" fill="#1f2a44"/>
+    <polygon points="240.0,166.0 227.9,145.0 252.1,145.0" fill="#ff8a3d"/>
+    <ellipse cx="196" cy="160" rx="12" ry="7" fill="#ffb3c7"/>
+    <ellipse cx="284" cy="160" rx="12" ry="7" fill="#ffb3c7"/>
+    <rect x="155" y="165" width="170" height="22" rx="11" ry="11" fill="#e5484d"/>
+    <rect x="268" y="175" width="22" height="55" rx="8" ry="8" fill="#e5484d" transform="rotate(-12 279 202)"/>
+  </g>
+</svg>

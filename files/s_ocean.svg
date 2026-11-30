@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd" width="480" height="360" viewBox="0 0 480 360" version="1.1">
+  <sodipodi:namedview inkscape:document-units="px" pagecolor="#ffffff" bordercolor="#666666"/>
+  <title>海底世界（完成範例）</title>
+  <g inkscape:groupmode="layer" inkscape:label="完成範例" id="layer1">
+    <defs><linearGradient id="sk_ocean" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#38bdf8"/><stop offset="1" stop-color="#1e3a8a"/></linearGradient></defs><rect x="0" y="0" width="480" height="360" fill="url(#sk_ocean)"/>
+    <polygon points="60.0,0.0 100.0,0.0 180.0,360.0 120.0,360.0" fill="#ffffff" opacity=".12"/><polygon points="200.0,0.0 240.0,0.0 320.0,360.0 260.0,360.0" fill="#ffffff" opacity=".12"/><polygon points="330.0,0.0 370.0,0.0 450.0,360.0 390.0,360.0" fill="#ffffff" opacity=".12"/>
+    <path d="M0,270 C40,220 90,230 120,260 C150,215 220,225 250,265 L250,300 L0,300 Z" fill="#1e40af" opacity=".5"/><path d="M300,280 C340,230 420,230 480,260 L480,300 L300,300 Z" fill="#1e40af" opacity=".5"/>
+    <ellipse cx="300" cy="120" rx="16" ry="9" fill="#fbbf24"/><polygon points="314.0,120.0 326.0,111.0 326.0,129.0" fill="#fbbf24"/><circle cx="292" cy="118" r="2" fill="#1f2a44"/><ellipse cx="340" cy="150" rx="16" ry="9" fill="#fbbf24"/><polygon points="354.0,150.0 366.0,141.0 366.0,159.0" fill="#fbbf24"/><circle cx="332" cy="148" r="2" fill="#1f2a44"/><ellipse cx="380" cy="110" rx="16" ry="9" fill="#fbbf24"/><polygon points="394.0,110.0 406.0,101.0 406.0,119.0" fill="#fbbf24"/><circle cx="372" cy="108" r="2" fill="#1f2a44"/>
+    <path d="M0,320 C100,305 200,330 300,312 C380,300 440,315 480,308 L480,360 L0,360 Z" fill="#fde68a"/>
+  </g>
+</svg>

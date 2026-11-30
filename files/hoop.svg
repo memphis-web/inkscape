@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd" width="480" height="360" viewBox="0 0 480 360" version="1.1">
+  <sodipodi:namedview inkscape:document-units="px" pagecolor="#ffffff" bordercolor="#666666"/>
+  <title>彩虹呼拉圈（完成範例）</title>
+  <g inkscape:groupmode="layer" inkscape:label="完成範例" id="layer1">
+    
+    <path d="M369.9,189.5 A130,130 0 0,1 308.9,295.2" fill="none" stroke="#e5484d" stroke-width="24" stroke-linejoin="round" stroke-linecap="round"/><path d="M301.0,299.8 A130,130 0 0,1 179.0,299.8" fill="none" stroke="#ff8a3d" stroke-width="24" stroke-linejoin="round" stroke-linecap="round"/><path d="M171.1,295.2 A130,130 0 0,1 110.1,189.5" fill="none" stroke="#ffd166" stroke-width="24" stroke-linejoin="round" stroke-linecap="round"/><path d="M110.1,180.5 A130,130 0 0,1 171.1,74.8" fill="none" stroke="#22a06b" stroke-width="24" stroke-linejoin="round" stroke-linecap="round"/><path d="M179.0,70.2 A130,130 0 0,1 301.0,70.2" fill="none" stroke="#3b82f6" stroke-width="24" stroke-linejoin="round" stroke-linecap="round"/><path d="M308.9,74.8 A130,130 0 0,1 369.9,180.5" fill="none" stroke="#a855f7" stroke-width="24" stroke-linejoin="round" stroke-linecap="round"/>
+    <circle cx="240" cy="185" r="55" fill="#fde2c4" stroke="#1f2a44" stroke-width="3" stroke-linejoin="round"/>
+    <path d="M187,175 C190,125 290,125 293,175 C270,150 210,150 187,175 Z" fill="#3f1d0b"/>
+    <circle cx="220" cy="190" r="6" fill="#1f2a44"/>
+    <circle cx="260" cy="190" r="6" fill="#1f2a44"/>
+    <ellipse cx="240" cy="210" rx="10" ry="6" fill="#e5484d"/>
+    <ellipse cx="205" cy="205" rx="9" ry="5" fill="#ffb3c7"/>
+    <ellipse cx="275" cy="205" rx="9" ry="5" fill="#ffb3c7"/>
+  </g>
+</svg>

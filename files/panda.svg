@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd" width="480" height="360" viewBox="0 0 480 360" version="1.1">
+  <sodipodi:namedview inkscape:document-units="px" pagecolor="#ffffff" bordercolor="#666666"/>
+  <title>熊貓臉（完成範例）</title>
+  <g inkscape:groupmode="layer" inkscape:label="完成範例" id="layer1">
+    <circle cx="165" cy="105" r="30" fill="#1f2a44"/><circle cx="315" cy="105" r="30" fill="#1f2a44"/>
+    <ellipse cx="240" cy="180" rx="105" ry="90" fill="#ffffff" stroke="#1f2a44" stroke-width="4" stroke-linejoin="round"/>
+    
+    <ellipse cx="200" cy="172" rx="24" ry="32" fill="#1f2a44" transform="rotate(30 200 172)"/>
+    <ellipse cx="280" cy="172" rx="24" ry="32" fill="#1f2a44" transform="rotate(-30 280 172)"/>
+    <circle cx="203" cy="166" r="9" fill="#ffffff"/>
+    <circle cx="277" cy="166" r="9" fill="#ffffff"/>
+    <circle cx="205" cy="167" r="5" fill="#1f2a44"/>
+    <circle cx="275" cy="167" r="5" fill="#1f2a44"/>
+    <ellipse cx="240" cy="205" rx="14" ry="9" fill="#1f2a44"/>
+    <ellipse cx="240" cy="228" rx="10" ry="6" fill="#ff6b9a"/>
+    <ellipse cx="180" cy="215" rx="14" ry="8" fill="#ffb3c7"/>
+    <ellipse cx="300" cy="215" rx="14" ry="8" fill="#ffb3c7"/>
+  </g>
+</svg>
